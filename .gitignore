@@ -1,0 +1,12 @@
+# TLS certificates and private keys
+tls/
+*.key
+
+# Local backups
+*.backup
+
+# AWS infrastructure configuration
+cluster.yaml
+
+# Installation archives
+*.tar.gz
